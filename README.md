@@ -1,3 +1,9 @@
+<table><tr>
+<td><a href="https://www.youtube.com/@ludoanalisiscrucial"><img src="recursos/logo-ludoanalisis-crucial.png" width="64" alt="LudoAnálisis Crucial"></a></td>
+<td>Una herramienta de <b><a href="https://www.youtube.com/@ludoanalisiscrucial">LudoAnálisis Crucial</a></b>, el canal de análisis técnico de videojuegos retro.<br>
+🎬 <a href="https://www.youtube.com/@ludoanalisiscrucial">Ver el vídeo: Tomb Raider en Saturn y PlayStation</a> · 📺 <a href="https://www.youtube.com/@ludoanalisiscrucial?sub_confirmation=1">Suscríbete al canal</a></td>
+</tr></table>
+
 # Modo foto para Tomb Raider (1996) en BizHawk
 
 Congela el mundo en mitad de la partida y suelta la cámara: muévela por el nivel, haz fotos y graba vídeo. Vuelves a
