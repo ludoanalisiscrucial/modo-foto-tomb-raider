@@ -125,8 +125,8 @@ comentados en el propio script.
 ## Créditos y licencia
 
 - Script: **LudoAnálisis Crucial**. Licencia MIT (archivo `LICENSE`): úsalo, cámbialo y compártelo.
-- **Tomb Raider** es de Core Design / Eidos (hoy Crystal Dynamics). **Tomb Raider Saturn Remix** es obra de su
-  autor (ver su proyecto); este script solo mueve su cámara.
+- **Tomb Raider** es de Core Design / Eidos (hoy Crystal Dynamics). **Tomb Raider Saturn Remix** es obra de
+  [AJBats](https://github.com/AJBats/saturn-tr-remix); este script solo mueve su cámara.
 - Hecho con [BizHawk](https://github.com/TASEmulators/BizHawk).
 
 ¿Has hecho una foto bonita? Compártela en los comentarios del vídeo.
